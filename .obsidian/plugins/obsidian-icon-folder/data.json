@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "twemoji",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "LiCable",
+      "LiBookOpen",
+      "LiSwords",
+      "LiActivity",
+      "LiHome",
+      "LiAlertCircle",
+      "LiArrowUpZa"
+    ],
+    "recentlyUsedIconsSize": 12,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "00 Головна": {
+    "iconName": "LiHome",
+    "iconColor": "#0abaf5"
+  },
+  "03 Лор/Великі війни/Перша Війна Влади.md": {
+    "iconName": "LiSwords",
+    "iconColor": "#be5e04"
+  },
+  "03 Лор": {
+    "iconName": "LiBookOpen",
+    "iconColor": "#d57f07"
+  },
+  "03 Лор/Великі війни": {
+    "iconName": "LiSwords",
+    "iconColor": "#a4640a"
+  },
+  "03 Лор/Взаємозв'язки": {
+    "iconName": "LiCable",
+    "iconColor": "#a56c09"
+  }
+}

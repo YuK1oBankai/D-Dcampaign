@@ -1,0 +1,301 @@
+{
+  "main": {
+    "id": "e9c02713626aa4fd",
+    "type": "split",
+    "children": [
+      {
+        "id": "450fc225cc7fe755",
+        "type": "tabs",
+        "dimension": 34.56790123456789,
+        "children": [
+          {
+            "id": "3d08709894e7e274",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Лор/Давня історія/Створення.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Створення"
+            }
+          },
+          {
+            "id": "04f1e85d9deee0b7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "06 Предмети/Звичайні предмети.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Звичайні предмети"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "8f85a58a8ccea2b9",
+        "type": "tabs",
+        "dimension": 36.24338624338625,
+        "children": [
+          {
+            "id": "9e40358158f9aee8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Головна/Правила/Правила.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Правила"
+            }
+          },
+          {
+            "id": "08a21fb985642c25",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Лор/Великі війни/Перша Війна Влади.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Перша Війна Влади"
+            }
+          }
+        ]
+      },
+      {
+        "id": "8118a31e9e8fecd3",
+        "type": "tabs",
+        "dimension": 29.18871252204586,
+        "children": [
+          {
+            "id": "06d8608a3e90b90a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02 Світ/Локації/Корчма.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Корчма"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "908d3876e9a46d83",
+    "type": "split",
+    "children": [
+      {
+        "id": "d560fb246d9cf1e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fc8ee1cf61624029",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловий менеджер"
+            }
+          },
+          {
+            "id": "f88c8079903ecc77",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Пошук"
+            }
+          },
+          {
+            "id": "79428120321ad338",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 255.50260543823242
+  },
+  "right": {
+    "id": "67653ac7fc19e472",
+    "type": "split",
+    "children": [
+      {
+        "id": "17f4fdbb5c5e99ed",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cc9dde68c149e7aa",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "02 Світ/Локації/Корчма.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Зворотні посилання для Корчма"
+            }
+          },
+          {
+            "id": "bfe196ae0d05d574",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Енциклопедія істот/Персонажі.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Вихідні посилання з Персонажі"
+            }
+          },
+          {
+            "id": "f12eff1a5c37b833",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Мітки"
+            }
+          },
+          {
+            "id": "0b8df67aaf512304",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Всі властивості"
+            }
+          },
+          {
+            "id": "69b3d2fbc0e30558",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Енциклопедія істот/Персонажі.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Вміст Персонажі"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Відкрити провідник файлів": false,
+      "graph:Граф": false,
+      "canvas:Створити нове полотно": false,
+      "daily-notes:Сьогоднішня нотатка": false,
+      "templates:Вставити шаблон": false,
+      "command-palette:Відкрити меню команд": false,
+      "bases:Створити нову базу": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "06d8608a3e90b90a",
+  "lastOpenFiles": [
+    "07 Розробка/Ідеї.md",
+    "02 Світ/Локації/Корчма.md",
+    "06 Предмети/Звичайні предмети.md",
+    "00 Головна/Правила/Правила.md",
+    "03 Лор/Давня історія/Створення.md",
+    "03 Лор/Взаємозв'язки/Взаємозв'язки.md",
+    "03 Лор/Великі війни/Перша Війна Влади.md",
+    "02 Світ/Космологія/Пекло.md",
+    "01 Гравці/Рома.md",
+    "00 Головна/Незакриті питання/Наслідки.md",
+    "03 Лор/Взаємозв'язки",
+    "00 Головна/Незакриті питання/Незакриті питання.md",
+    "07 Розробка/Чернетки.md",
+    "05 Бестіарій/Нечисть/Нечисть.md",
+    "01 Гравці/Ігор.md",
+    "01 Гравці/Андрій.md",
+    "02 Світ/Релігія та Боги/Боги.md",
+    "07 Розробка/Ідеї артефактів та предметів.md",
+    "07 Розробка/Ідеї босів.md",
+    "07 Розробка/Ідеї монстрів.md",
+    "07 Розробка/Майбутні пригоди.md",
+    "01 Гравці/Сєрий.md",
+    "01 Гравці/Ілля.md",
+    "05 Бестіарій/Духи/Світ Духів.md",
+    "00 Головна/Кампанія/Історія Кампанії/калькулятор до сесії 3.md",
+    "05 Бестіарій/Енциклопедія істот/Класи та професії.md",
+    "00 Головна/Кампанія/Історія Кампанії/Сесія 3.md",
+    "05 Бестіарій/Звичайні моби",
+    "Excalidraw",
+    "08 Картинки/Карти",
+    "08 Картинки/Артефакти",
+    "08 Картинки/Локації",
+    "08 Картинки/Монстри",
+    "08 Картинки/НПС",
+    "08 Картинки",
+    "07 Розробка",
+    "Без назви.canvas",
+    "IMG_20260614_010328_483.jpg",
+    "ChatGPT Image Jun 13, 2026, 05_48_46 PM.png"
+  ]
+}
