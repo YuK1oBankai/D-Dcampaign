@@ -6,13 +6,18 @@
     "emojiStyle": "twemoji",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiImages",
+      "LiBowArrow",
+      "🧜‍♀️",
+      "LiGlobe2",
+      "👨",
+      "LiPanda",
+      "LiNotebook",
+      "LiBackpack",
       "LiCable",
       "LiBookOpen",
       "LiSwords",
-      "LiActivity",
-      "LiHome",
-      "LiAlertCircle",
-      "LiArrowUpZa"
+      "LiActivity"
     ],
     "recentlyUsedIconsSize": 12,
     "rules": [],
@@ -55,5 +60,27 @@
   "03 Лор/Взаємозв'язки": {
     "iconName": "LiCable",
     "iconColor": "#a56c09"
-  }
+  },
+  "06 Предмети": {
+    "iconName": "LiBackpack",
+    "iconColor": "#831891"
+  },
+  "07 Розробка": {
+    "iconName": "LiNotebook",
+    "iconColor": "#fafafa"
+  },
+  "04 НПС": "🧜‍♀️",
+  "05 Бестіарій": {
+    "iconName": "LiPanda",
+    "iconColor": "#065700"
+  },
+  "02 Світ": {
+    "iconName": "LiGlobe2",
+    "iconColor": "#4ff3b4"
+  },
+  "01 Гравці": {
+    "iconName": "LiBowArrow",
+    "iconColor": "#f0d23d"
+  },
+  "08 Картинки": "LiImages"
 }
