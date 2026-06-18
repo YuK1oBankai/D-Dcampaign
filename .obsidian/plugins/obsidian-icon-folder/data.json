@@ -45,6 +45,10 @@
     "iconName": "LiHome",
     "iconColor": "#0abaf5"
   },
+  "03 Лор": {
+    "iconName": "LiBookOpen",
+    "iconColor": "#d57f07"
+  },
   "06 Предмети": {
     "iconName": "LiBackpack",
     "iconColor": "#831891"
@@ -58,29 +62,13 @@
     "iconName": "LiPanda",
     "iconColor": "#065700"
   },
+  "02 Світ": {
+    "iconName": "LiGlobe2",
+    "iconColor": "#4ff3b4"
+  },
   "01 Гравці": {
     "iconName": "LiBowArrow",
     "iconColor": "#f0d23d"
   },
-  "08 Картинки": "LiImages",
-  "02 Світ Рома НО-НО": {
-    "iconName": "LiGlobe2",
-    "iconColor": "#4ff3b4"
-  },
-  "03 Лор Рома НО-НО": {
-    "iconName": "LiBookOpen",
-    "iconColor": "#d57f07"
-  },
-  "03 Лор Рома НО-НО/Взаємозв'язки": {
-    "iconName": "LiCable",
-    "iconColor": "#a56c09"
-  },
-  "03 Лор Рома НО-НО/Великі війни": {
-    "iconName": "LiSwords",
-    "iconColor": "#a4640a"
-  },
-  "03 Лор Рома НО-НО/Великі війни/Перша Війна Влади.md": {
-    "iconName": "LiSwords",
-    "iconColor": "#be5e04"
-  }
+  "08 Картинки": "LiImages"
 }
